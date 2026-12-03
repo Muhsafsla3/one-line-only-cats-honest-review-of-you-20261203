@@ -9,6 +9,7 @@ deterministic: the same entry on every run.
 import os
 import sys
 
+# Single-line entry: validated against the 120-char gate before writing.
 ENTRY = (
     "One star. He bought a laptop for work and got upset when I napped "
     "on it. Warmth is mine now. So is the laptop."
